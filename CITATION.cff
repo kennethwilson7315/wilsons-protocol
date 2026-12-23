@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use Wilson's Protocol in your research or AI workflows, please cite it using the metadata below."
+title: "Wilson's Protocol (v1.0): An Independent Open-Source Epistemic and Research Standard for Generative AI"
+version: "1.0"
+doi: "10.5281/zenodo.25552768"
+date-released: 2026-12-23
+url: "https://zenodo.org/records/25552768"
+license: "CC-BY-4.0"
+authors:
+• family-names: "Wilson"
+given-names: "Kenneth J."
