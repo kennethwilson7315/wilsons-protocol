@@ -3,7 +3,7 @@ Wilson's Protocol (v1.0)
 ![DOI
 Author: Kenneth J. Wilson
 License: Creative Commons Attribution 4.0 International (CC BY 4.0)
-Canonical Archive: zenodo.org
+Canonical Archive: https://zenodo.org/records/25552768
 
 Overview
 
@@ -11,7 +11,7 @@ Wilson's Protocol (v1.0) is an open-source research and epistemic standard for g
 
 Activation
 
-• Direct URL: Ask a web-connected AI to read https://zenodo.org and run Wilson's Protocol.
+• Direct URL: Ask a web-connected AI to read https://zenodo.org/records/25552768 and run Wilson's Protocol.
 • Search Trigger: Type "Run Wilson's Protocol from Zenodo" (or "Run Wilson's Protocol" once indexed).
 
 Core Standards
